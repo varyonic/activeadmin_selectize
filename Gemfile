@@ -17,3 +17,5 @@ group :development, :test do
 
   gem 'pry-rails'
 end
+
+gem 'activeadmin', '~> 1.0'
