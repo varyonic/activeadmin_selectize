@@ -28,3 +28,5 @@ group :development, :test do
   # Tools
   gem 'pry-rails'
 end
+
+gem 'activeadmin', '~> 1.0'
